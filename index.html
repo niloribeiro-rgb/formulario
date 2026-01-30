@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+
+<body>
+    <div class="account-create">
+        <h1>cadastro</h1>
+        <label for="nome">nome</label> <br>
+        <input type="text" id="nome" name="nome" placeholder="seu nome" required> <br>
+        <label for="cpf">cpf</label> <br>
+        <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" required> <br>
+        <label for="endereco">endereço</label> <br>
+        <input type="text" id="endereco" name="endereco" placeholder="seu endereço" required> <br>
+        <label for="senha">senha</label> <br>
+        <input type="text" id="senha" name="senha" placeholder="senha" required> <br>
+        <input type="submit"> <br> <br>
+        <!-- ctrl + space -->
+        <!-- name para sql required obrigatorio-->
+        <div class="fieldset1">
+            <fieldset>
+                <legend>genero</legend>
+                <label for="feminino">femino</label>
+                <input type="radio" id="feminino" name="genero" value="f">
+                <label for="masculino">masculino</label>
+                <input type="radio" id="masculino" name="genero" value="m">
+                <!-- tem que ser mesmo name -->
+            </fieldset>
+        </div>
+        <br>
+        <div class="fieldset2">
+            <fieldset>
+                <legend>curso</legend>
+                <input type="checkbox" id="fisica" name="fisica" value="fis">
+                <label for="fisica">fisica</label>
+                <input type="checkbox" id="matamatica" name="matamatica" value="mat">
+                <label for="fisica">matamatica</label>
+                <input type="checkbox" id="quimica" name="quimica" value="qui">
+                <label for="fisica">quimica</label>
+            </fieldset>
+        </div>
+        <br>
+        <label for="categorias">categorias</label> <br>
+        <select name="categorias" id="categorias">
+            <option value="livros">livros</option>
+            <option value="">livros</option>
+            <option value="livros">livros</option>
+        </select>
+    </div>
+    <textarea name="" id="" cols="30" rows="10"></textarea>
+
+
+    
+</body>
+
+</html>
